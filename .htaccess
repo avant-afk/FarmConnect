@@ -1,0 +1,9 @@
+Options -Indexes
+
+<FilesMatch "(^\.|\.sql$|\.md$|\.ini$|\.log$|\.bak$|\.dist$|\.example$)">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(db|_db|promote_admin)\.php$">
+    Require all denied
+</FilesMatch>
